@@ -1,14 +1,15 @@
+# Proyecto Aromas Duo
+
 ## Evidencia GA7-220501096-AA3-EV01
 
-En esta fase se desarrolló:
+En esta fase del proyecto se desarrolló:
 
-- Codificación del modelo
-- Integración con MySQL mediante JDBC
-- Documentación interna con JavaDoc
-- Prueba de conexión
-- Aplicación de estándares de codificación
+- Codificación del modelo en Java.
+- Integración con base de datos MySQL mediante JDBC.
+- Implementación de operaciones CRUD.
+- Documentación interna utilizando estándar JavaDoc.
+- Prueba de conexión a la base de datos.
+- Aplicación de estándares de codificación.
+- Uso de control de versiones con Git y GitHub (rama evidencia-AA3-EV01).
 
-git add . 
-git commit -m "Actualización README evidencia AA3 EV01"
-git push
-
+Este módulo corresponde a la fase de desarrollo del software según los artefactos definidos previamente (diagramas, historias de usuario y diseño del sistema).
