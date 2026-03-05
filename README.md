@@ -1,6 +1,7 @@
 # Proyecto Aromas Duo
 
-## Evidencia GA7-220501096-AA3-EV01
+## GA7-220501096-AA3-EV01
+Codificación de módulos del software utilizando Hibernate y Maven
 
 En esta fase del proyecto se desarrolló:
 
